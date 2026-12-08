@@ -1,7 +1,117 @@
 {
-  "last_updated": "2026-12-07",
-  "total_count": 1550,
+  "last_updated": "2026-12-08",
+  "total_count": 1563,
   "articles": [
+    {
+      "id": "4c327457",
+      "title": "주민 참여 공유주차장 주민 몫 10%는 왜 사라졌나…박오임, 주민 수익 환원해야 - 마을신문 금천in",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RUmowQVpxdlFFY3RuOC1vLVV4NFlmcGJTR2k3eWlNcmRob0VpQ1JoX05TZ2dTcnlCLUplbzFFN1VESE9xZmdRVFJuTGZaa1dDOFlHbzB6cVpxYm5BaFFOTDVHWFN0Q0U3a3c?oc=5",
+      "source": "마을신문 금천in",
+      "published_date": "2026-12-08",
+      "summary": "주민 참여 공유주차장 주민 몫 10%는 왜 사라졌나…박오임, 주민 수익 환원해야&nbsp;&nbsp;마을신문 금천in",
+      "category": "뉴스",
+      "collected_date": "2026-12-08"
+    },
+    {
+      "id": "3babe93d",
+      "title": "주차면 공유하면 수익 생긴다! 사상구, 도심 주차난 해소 위한 ‘주차공유사업’ 추진 - 국제신문",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcXNjYlRPLUFUOGtZVTJ3cjJ0aGVwSGloeVZucENpTVVkY0lieXJ0bjBtaHE2MmtOQXhjWk4xd2JZbW1zeGdLNlJJek9kck5OOGpYbjRKU3J3NnB5dVEwaGZiTUtUZWRpdnFKUEZnUHoxQTEtTW56b3pja192akYwdFcwX2xPQkd2V2x6ZjFR?oc=5",
+      "source": "국제신문",
+      "published_date": "2026-12-08",
+      "summary": "주차면 공유하면 수익 생긴다! 사상구, 도심 주차난 해소 위한 ‘주차공유사업’ 추진&nbsp;&nbsp;국제신문",
+      "category": "뉴스",
+      "collected_date": "2026-12-08"
+    },
+    {
+      "id": "a9267669",
+      "title": "주차공간 공유하고 수익 창출…부산 사상구, 쏘카와 업무 협약 - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YR2EtbEdfamNCUVAxMWZyR0w0ZjBJRDZwU3NqbmgwYzRUNHUtYnEtMkwycmZBYVVDMkRkMXVuXzhyQldhbmJlNWpmOUZnSWFZc0dfX2ZKYTlIYy15VjlF?oc=5",
+      "source": "뉴스1",
+      "published_date": "2026-12-08",
+      "summary": "주차공간 공유하고 수익 창출…부산 사상구, 쏘카와 업무 협약&nbsp;&nbsp;뉴스1",
+      "category": "뉴스",
+      "collected_date": "2026-12-08"
+    },
+    {
+      "id": "65b484dd",
+      "title": "사상구, 도심 주차난 해소 위한 주차공유사업 추진 - 웹이코노미",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkTW56dlFUMXlNbnNDNlZHeTlDVktVMVpaUkJ0TF9fVEY1cTBrV2VJaEhiY3VUWUxpOUlMbzJtcHlkUkJ0STByU0RCVDFNZkZTUmYzS0hFRlJjX01haXFoSE9ZZnQ1SjNhSlFIS2REYXllQQ?oc=5",
+      "source": "웹이코노미",
+      "published_date": "2026-12-08",
+      "summary": "사상구, 도심 주차난 해소 위한 주차공유사업 추진&nbsp;&nbsp;웹이코노미",
+      "category": "뉴스",
+      "collected_date": "2026-12-08"
+    },
+    {
+      "id": "3637d66e",
+      "title": "부산 사상구, 유휴 주차면 시간대 개방…도심 주차난 해소 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zdlVvYmtQYzE2M0g4MXM2dzdzNUc4c0pSRUpsRGtuQkpiUkoyZy1sNXAzYldheDJnS3FEQnAweUt1ZnE4NnRyajlNc05mSXQxenlpOFhNRWwwUV9P?oc=5",
+      "source": "뉴스핌",
+      "published_date": "2026-12-08",
+      "summary": "부산 사상구, 유휴 주차면 시간대 개방…도심 주차난 해소&nbsp;&nbsp;뉴스핌",
+      "category": "뉴스",
+      "collected_date": "2026-12-08"
+    },
+    {
+      "id": "1698c82e",
+      "title": "의정부 금오동 주차난 ‘숨통’… 캠프 카일 임시 공영주차장 운영 - 기호일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GRG05Z2NXVHhMb01OaHZSWXpnR2prVTh3X0hyS3VuLUJaeEFVRjd1YnoyOUtSa1ZkdlB0YXF6TmdTcF9TcEctYU9ISkJFLUVhZWMtRjJ5ZmlER25YUEJWWG42ZDNnNmlYekQ4NnphQQ?oc=5",
+      "source": "기호일보",
+      "published_date": "2026-12-08",
+      "summary": "의정부 금오동 주차난 ‘숨통’… 캠프 카일 임시 공영주차장 운영&nbsp;&nbsp;기호일보",
+      "category": "뉴스",
+      "collected_date": "2026-12-08"
+    },
+    {
+      "id": "174bb3b7",
+      "title": "진형익 창원시의원 \"주거지역 야간 주차난 해소 제안\" - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKckFhZzJGVi1FRDc5Ymxrck1KMFpDbkpZaU02R0wzTkJwdUZjamlYRWRCUHRaNjZiSzNOazlNZWlRWHFkcEhneFZVYVM1SUdBMjRwbHhRVTItT2cwVUYzY0pkc0l2U2xNOXpCcDZrMVNBU2wybDZUbNIBeEFVX3lxTFBKckFhZzJGVi1FRDc5Ymxrck1KMFpDbkpZaU02R0wzTkJwdUZjamlYRWRCUHRaNjZiSzNOazlNZWlRWHFkcEhneFZVYVM1SUdBMjRwbHhRVTItT2cwVUYzY0pkc0l2U2xNOXpCcDZrMVNBU2wybDZUbA?oc=5",
+      "source": "뉴시스",
+      "published_date": "2026-12-08",
+      "summary": "진형익 창원시의원 \"주거지역 야간 주차난 해소 제안\"&nbsp;&nbsp;뉴시스",
+      "category": "뉴스",
+      "collected_date": "2026-12-08"
+    },
+    {
+      "id": "fbb853e1",
+      "title": "연수역 일대 주차난 숨통… 공영주차장 입체화 사업 - 경인일보",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BQnBoQ1Z5Z05kYUlXdW9UaUl3dnFfUmJWdUFkNE42Tm1uY3VjMTdTODlCdHVPdkliQWQ1SlVjWmJCOFVxdFVtTlU0NWJQbHk3UHc?oc=5",
+      "source": "경인일보",
+      "published_date": "2026-12-08",
+      "summary": "연수역 일대 주차난 숨통… 공영주차장 입체화 사업&nbsp;&nbsp;경인일보",
+      "category": "뉴스",
+      "collected_date": "2026-12-08"
+    },
+    {
+      "id": "748cb8ab",
+      "title": "태백시, 만성 주차난 해소 '장기 방치 빈터 주차장 조성 확대' > 뉴스데스크 - MBC 강원영동",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16VC1FdDRnUFRzR3E1MlZETVRqT29WeThtYnk1dGo2XzFXenFFeXRtc19qUGJaY3NiT0todzlhZmhpLWdmM1BoTnFuUmxjcWpDQUpOM3FKRFNLeWxUQlE?oc=5",
+      "source": "MBC 강원영동",
+      "published_date": "2026-12-08",
+      "summary": "태백시, 만성 주차난 해소 '장기 방치 빈터 주차장 조성 확대' > 뉴스데스크&nbsp;&nbsp;MBC 강원영동",
+      "category": "뉴스",
+      "collected_date": "2026-12-08"
+    },
+    {
+      "id": "594227ec",
+      "title": "남양주시, 퇴계원 생활현안 해법 찾는다…주차난부터 교통·유휴부지까지 - 시정일보",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tMFlfNFhtWk1Fb0FIOU9sTnd2VXVjbnNCdXpQbGttd2lrSFAzR2EybTcyc3AzVWxrV2NzdlRZcE40Z0JRcy1Rcm5JS0xlTHZjeGVYR3YteGkwaUhteC1RMzJhMmJva0FBZWpV?oc=5",
+      "source": "시정일보",
+      "published_date": "2026-12-08",
+      "summary": "남양주시, 퇴계원 생활현안 해법 찾는다…주차난부터 교통·유휴부지까지&nbsp;&nbsp;시정일보",
+      "category": "뉴스",
+      "collected_date": "2026-12-08"
+    },
+    {
+      "id": "31d724b0",
+      "title": "의정부도시공사, 금오동 일대 주차난해소 ‘희소식’ - 현대일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rUzZYUmVEc1VVQ2JIbnpORm42bFBlcjlqcjhPMFhpTG1ad2VmcWVDOEs0WmxoRkdNaWZUZ1B4emNCWDRGZEUybWdSZ1hrOXdxNjZfWXdBMG4xbGEyUmJSWEpSdUd1bVJTYmcwNFlB?oc=5",
+      "source": "현대일보",
+      "published_date": "2026-12-08",
+      "summary": "의정부도시공사, 금오동 일대 주차난해소 ‘희소식’&nbsp;&nbsp;현대일보",
+      "category": "뉴스",
+      "collected_date": "2026-12-08"
+    },
     {
       "id": "6ebffceb",
       "title": "미추홀구의회, 「인천가정법원 부설주차장 개방 약속 이행」 촉구 건의안 발의 - 세정포커스",
@@ -143,6 +253,16 @@
       "collected_date": "2026-12-07"
     },
     {
+      "id": "34a74aeb",
+      "title": "미추홀구의회, 「인천가정법원 부설주차장 개방 약속 이행」 촉구 건의안 발의 - 인천타임스",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuWGhGYWN2N1NaMHM4UzdyOHg2WnlXN21RLUs0ellYaUdvN3AzY1VTSV90SXZQTl9xdlZhUVpXb2FDTlRoVFdRaWtBMnNpUHJ1STJFZ0ZR?oc=5",
+      "source": "인천타임스",
+      "published_date": "2026-12-05",
+      "summary": "미추홀구의회, 「인천가정법원 부설주차장 개방 약속 이행」 촉구 건의안 발의&nbsp;&nbsp;인천타임스",
+      "category": "뉴스",
+      "collected_date": "2026-12-08"
+    },
+    {
       "id": "f421c7a5",
       "title": "정혜정 시의원 \"김해 주차난, 기존 주차공간 활용부터 개선해야\" - 김해뉴스",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51T00xLVF4OHZTc05Ccy1rMVd4UFk5eDdMREg4ZkhMZGlsTm05a2VLNndSVVRXQlZtdU1sdmhvVmdzS3V0aG8xUnlGXzlzNGhETndjQVNwSUljMy1JbFNFS1Z3bkxqVFZYR3hzRzZ3?oc=5",
@@ -251,6 +371,16 @@
       "summary": "(가칭)신대방삼거리역세권 장기전세주택 도시정비형 재개발사업개발행위허가 제한 시행계획&nbsp;&nbsp;정보소통광장",
       "category": "공고·결재문서",
       "collected_date": "2026-12-05"
+    },
+    {
+      "id": "4c3b2a67",
+      "title": "미추홀구의회, ‘인천가정법원 부설주차장 개방 약속 이행’ 촉구 건의안 발의 - 전국매일신문",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KSXZTclZzV09lU19iYzdxZU1PZUhqQTRDQWc3NFM1U011YW9nNmd4QS1YM0JvRU9PSlY2YkVKdlE3SjRxOVVNM1BmcHJHZlhPMW1LcDh6cENVaXBqUl9NSVdaN2FjbHlOMnJ2enBn?oc=5",
+      "source": "전국매일신문",
+      "published_date": "2026-12-04",
+      "summary": "미추홀구의회, ‘인천가정법원 부설주차장 개방 약속 이행’ 촉구 건의안 발의&nbsp;&nbsp;전국매일신문",
+      "category": "뉴스",
+      "collected_date": "2026-12-08"
     },
     {
       "id": "4a3051e4",
