@@ -1,7 +1,27 @@
 {
-  "last_updated": "2026-12-20",
-  "total_count": 1691,
+  "last_updated": "2026-12-21",
+  "total_count": 1699,
   "articles": [
+    {
+      "id": "e2d4617f",
+      "title": "과천 지식정보타운 입주기업, 교통·주차난 개선 요구 - OBS경인TV",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxM2IyTlhzc0FjeTBGODlhVkt2NjAxWmxQamUwMWZSMnJ0eFY0V09WRWpLbDM5M19QbDgxUEYwbXhfeThZNFNudDk1X0hSY1BMWUtoSVdhVTJzWjBocHg3VXhHaUt3TUJkX213Y1F3?oc=5",
+      "source": "OBS경인TV",
+      "published_date": "2026-12-21",
+      "summary": "과천 지식정보타운 입주기업, 교통·주차난 개선 요구&nbsp;&nbsp;OBS경인TV",
+      "category": "뉴스",
+      "collected_date": "2026-12-21"
+    },
+    {
+      "id": "37920061",
+      "title": "용인특례시, 빈집 정비해 주민 주차난 해소 나선다 - 이뉴스투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qN2tFUVc1QW5rOGRMSkVQWXNmYnhlRFF1MXhQdXZhZko4RV9PdTNXeGhFVTd2Zzh1ajM3TmFnaGplbEc2V3FHVU0zOFRTblFtQjBPeFdEN1JTTndPSGRmbW1Ram5aZ05mcVY5MTNIWWHSAXRBVV95cUxPUnFNOGhFZlRqSHQ2ZTg1N1hRX01sc0VVVjh2WGE3Y3drMENOQkxzMmZQc09wbnlsdXBFbXlGa01xZV96azFmTTYxdmZ5UVVUbnA3al9GTEpWc3pqdDNYN3JGMXhSM3k0NUQxNFFwLWlvdDctWg?oc=5",
+      "source": "이뉴스투데이",
+      "published_date": "2026-12-21",
+      "summary": "용인특례시, 빈집 정비해 주민 주차난 해소 나선다&nbsp;&nbsp;이뉴스투데이",
+      "category": "뉴스",
+      "collected_date": "2026-12-21"
+    },
     {
       "id": "bcdf6a9b",
       "title": "'만성 주차난' 김해공항, 주차대행 도입…1천75면 확충 효과 - 매일경제 마켓",
@@ -21,6 +41,56 @@
       "summary": "성남 야탑동 먹자골목 주차난 해소 촉구…정연화 의원 \"행정이 직접 나서야\"&nbsp;&nbsp;동방일보",
       "category": "뉴스",
       "collected_date": "2026-12-20"
+    },
+    {
+      "id": "acca132a",
+      "title": "성북, 부설주차장 개방 참여 시설 개선 지원 - 서울일보",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HZHRWNTdHek53alFLbWRKbXVVUmRIT2RYczJTQnFKblZ4X0RfMmU1WVk5REcyRGlVN1R5ekdEUzZxRm1DaTFKU21hMkxvdm1NeTlFSmRNSjBuWWhMd0R1Q1B6SGlyRXV0TU440gFvQVVfeXFMT0dqOGZ6TjdOOWRaeUZYcHZPeFZBWEZZcXpPR21fbjVkYlFhUmxEOFY1SDUybnVqSllOcVZJM2pKUDRQMW9jcVdQaktweWQ4a054WFIxTXNZSUhOYWxuN3JnUTR3S2lkcjVOTWZEMXl3?oc=5",
+      "source": "서울일보",
+      "published_date": "2026-12-20",
+      "summary": "성북, 부설주차장 개방 참여 시설 개선 지원&nbsp;&nbsp;서울일보",
+      "category": "뉴스",
+      "collected_date": "2026-12-21"
+    },
+    {
+      "id": "aafeeeca",
+      "title": "주차장 개방 16년… 성북구, 안암동 선교회 시설 개선 지원 - 국제뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYOVI4bml2LU50ZUMwbU1DQzVBUF9idW14UFJacE1OMUZDemJpQ3RxanVDSUFMZGZKWk5BN28zd1lhLVBZVHdoYTVPa0FidG5LU1o1UjFNbGhZV1cxWDNRejRCZW55eU9vZWp2UzZ3?oc=5",
+      "source": "국제뉴스",
+      "published_date": "2026-12-20",
+      "summary": "주차장 개방 16년… 성북구, 안암동 선교회 시설 개선 지원&nbsp;&nbsp;국제뉴스",
+      "category": "뉴스",
+      "collected_date": "2026-12-21"
+    },
+    {
+      "id": "9d291862",
+      "title": "원도심 주차난·청년공간 해법은 토지은행…도시재생 길 찾는다:동아경제신문 & daenews.co.kr - 동아경제",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1abWItalNjbWxicDVnaTdHZjhkb0NwOUd5QWZOcEQzNTctRmZhT01ZcFhVUEVKOG1HOVhKQVFLVzdZdmhrbWfSAWJBVV95cUxQRzRCRW03aGVpeWo4eWFFYlkybk9aa05URGZlalNLQkZXQlJzWEw2cGx5akp1bUNZVkpjMzMtMDh4TTJZVmNTcnRQYmJfWFNVMlZxNEdzY29nM1h0TVBTUXVudw?oc=5",
+      "source": "동아경제",
+      "published_date": "2026-12-20",
+      "summary": "원도심 주차난·청년공간 해법은 토지은행…도시재생 길 찾는다:동아경제신문 & daenews.co.kr&nbsp;&nbsp;동아경제",
+      "category": "뉴스",
+      "collected_date": "2026-12-21"
+    },
+    {
+      "id": "c6e9a4f6",
+      "title": "[한 손 뉴스] 김해공항 만성 주차난 해소…민간업체 주차 대행 서비스 - 국제신문",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWVdWVVBGYWZfTkxtMVVrTjcwRHRhekE1dDRoWm4taWwyZzVyalJubkhkQVRoVThhNTNsdGROLWRabUpTV2djbU9yckpDeFhwR192RWxnSWY5UXJGeWlzNFpDOWVZV0VEbjEzTGNHZEx0T3FGNzQ0eS1UNmxoaEo4WFZBZXdsY3R5Q2docTFB?oc=5",
+      "source": "국제신문",
+      "published_date": "2026-12-20",
+      "summary": "[한 손 뉴스] 김해공항 만성 주차난 해소…민간업체 주차 대행 서비스&nbsp;&nbsp;국제신문",
+      "category": "뉴스",
+      "collected_date": "2026-12-21"
+    },
+    {
+      "id": "cdadce6d",
+      "title": "‘만성 주차난’ 김해공항, 21일부터 공식 주차대행 서비스 운영 - 서울신문",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mYzZha0U3cmE3RXhkeTRFeXdNYWs4UFFuY0JvdC05aGljTDVnbXVyTEJvNnRyaVBrMmtDMnR0dnY2ajJsbnc1SWRjTUNSRjNtN2NIandJdw?oc=5",
+      "source": "서울신문",
+      "published_date": "2026-12-20",
+      "summary": "‘만성 주차난’ 김해공항, 21일부터 공식 주차대행 서비스 운영&nbsp;&nbsp;서울신문",
+      "category": "뉴스",
+      "collected_date": "2026-12-21"
     },
     {
       "id": "7b862f6b",
@@ -281,6 +351,16 @@
       "summary": "화성시의회, 남양읍 주차난 해소 '공유주차' 등 실질적 대책 촉구&nbsp;&nbsp;피디언뉴스",
       "category": "뉴스",
       "collected_date": "2026-12-20"
+    },
+    {
+      "id": "c4176d76",
+      "title": "화성특례시의회, 정명희 의원 5분 발언 “주차면은 숫자가 아니라 시민이 쓸 수 있어야 공급” - 경인신문",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uM1BtaFZBU0FISDZ6UXBfZlhGSExseVR6aDFQYWJ3eVJpWThTODJKQVZuQy1wb2FDQnhwdUpzaGZyWHc0ZE1laVVpV3lVc0xQNkh1MngzeERMRWhxY09DUFpMMmd0MVE?oc=5",
+      "source": "경인신문",
+      "published_date": "2026-12-17",
+      "summary": "화성특례시의회, 정명희 의원 5분 발언 “주차면은 숫자가 아니라 시민이 쓸 수 있어야 공급”&nbsp;&nbsp;경인신문",
+      "category": "뉴스",
+      "collected_date": "2026-12-21"
     },
     {
       "id": "75efca7c",
