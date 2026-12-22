@@ -1,7 +1,77 @@
 {
-  "last_updated": "2026-12-21",
-  "total_count": 1699,
+  "last_updated": "2026-12-22",
+  "total_count": 1715,
   "articles": [
+    {
+      "id": "9d0b35d7",
+      "title": "경북도의회, 공실상권 활성화·공유주차제도 개선 방안 모색 - 열린뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FM3QxRnlKMDROZUVSUG5JY1BYSUpVQnJjdFZWSW1vZG1lb1QxS1JPZFJiTnF2YTFrRTc2YmdUQXhoSlpFMzFfbFo2SkxLZW9HcFcxWWdNcTZfOGJHbDJwOFp6UlJ0Zw?oc=5",
+      "source": "열린뉴스통신",
+      "published_date": "2026-12-22",
+      "summary": "경북도의회, 공실상권 활성화·공유주차제도 개선 방안 모색&nbsp;&nbsp;열린뉴스통신",
+      "category": "뉴스",
+      "collected_date": "2026-12-22"
+    },
+    {
+      "id": "d981b6e4",
+      "title": "'대구공항 주차난 해소' 연구 용역 진행 - Tbc.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWnZycUZka0c3d2NXeERNOVZnYjAwVk9yWHNpN1NXYWstUnQ5ZGRyejhLUnNBREt0TGRGczdKaFRQQi1Tb3BNbkpWQmxSZEpLZW14N3drbnhSUjZMc3ZUbjdqdzJsbHRnaGdrY2FUM3o4eFVlMXY0M3lnenJUNGZyVndHMUNhdw?oc=5",
+      "source": "Tbc.co.kr",
+      "published_date": "2026-12-22",
+      "summary": "'대구공항 주차난 해소' 연구 용역 진행&nbsp;&nbsp;Tbc.co.kr",
+      "category": "뉴스",
+      "collected_date": "2026-12-22"
+    },
+    {
+      "id": "97046978",
+      "title": "‘연말 원도심 주차난 해소 나선다’... 대전 중구, 민간주차장 준공영제 추진 - 충남일보",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAycjZEcXRmXy03NzQtbkx3WXNsWFVEMzk1Uzk1M2Y4cjE1eDYzNV9iWHBzalNEQ0tKdXlmdV9CYlNDMEg3b0x0RVRJQ0o3SE1yd1ktaW1LcXdoT0FOODdPenFrLThsQlRBNHRGM19pRUlFc00?oc=5",
+      "source": "충남일보",
+      "published_date": "2026-12-22",
+      "summary": "‘연말 원도심 주차난 해소 나선다’... 대전 중구, 민간주차장 준공영제 추진&nbsp;&nbsp;충남일보",
+      "category": "뉴스",
+      "collected_date": "2026-12-22"
+    },
+    {
+      "id": "b577df34",
+      "title": "세대당 1대 이상…중소 공동주택 주차난, 로봇으로 푼다 - 대한경제",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3Z3Q1cFB1MU96cXNnV0lIZE95Nkh3cDk2MENNekM2RmpVZEJ6R1QwV2RyTDNtSHJDSkxsSjBZSlVDNjJ6ZTMyczFJMGhBOHJuUDhwcmNpZVowbUZlRlpuOUlNT3hBVklJTW5ZSi1RWHlkNjlp?oc=5",
+      "source": "대한경제",
+      "published_date": "2026-12-22",
+      "summary": "세대당 1대 이상…중소 공동주택 주차난, 로봇으로 푼다&nbsp;&nbsp;대한경제",
+      "category": "뉴스",
+      "collected_date": "2026-12-22"
+    },
+    {
+      "id": "70452b77",
+      "title": "주차장 확보율 100% 넘긴 익산시… 지역별 주차난은 여전히 '극과 극' - 프레시안",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jYVRhVXJhUFBKWmpwLXFzSkNNTkk5ZjRiREIzTnEtbW5vbjJwTGtQUVN5a0w0b3BWRW42VDY2RkhGNjFvekVrWXRoM2NjcWtjaVY5QVFqTG15d1FicTlFcHpPQjlMRFNNaU80?oc=5",
+      "source": "프레시안",
+      "published_date": "2026-12-22",
+      "summary": "주차장 확보율 100% 넘긴 익산시… 지역별 주차난은 여전히 '극과 극'&nbsp;&nbsp;프레시안",
+      "category": "뉴스",
+      "collected_date": "2026-12-22"
+    },
+    {
+      "id": "78009fcb",
+      "title": "시흥시 차량등록사업소 주차난 심각…차단기는 설치하고 관리는 뒷전 - 내외일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RLXFrY2VWQ05vZVRSLS1OQkp6XzNlTXgtUUQwV0c1Z3J4U0Q5YkJsSGZKYjctajJiVlI1NVFGSk5XR2Q1V2MzZEgzVHZ0ODRiamo2S0Vnd2psUmVKUWFZTHRLay1lNGswY1VCNWZqSQ?oc=5",
+      "source": "내외일보",
+      "published_date": "2026-12-22",
+      "summary": "시흥시 차량등록사업소 주차난 심각…차단기는 설치하고 관리는 뒷전&nbsp;&nbsp;내외일보",
+      "category": "뉴스",
+      "collected_date": "2026-12-22"
+    },
+    {
+      "id": "062de49c",
+      "title": "부산역 주차난 해소 나선 코레일, 주차빌딩 민간개발사업자 모집 - 시사캐스트",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6SThUUHd4Mk1KMzhncDBzNjBxaWlzOGVyOGw4OHBFRlViTHlUbmM1Z0ZQeWpBRjRQVEJhMEIxV2xLanFlY1l5VHVYeEpnM3RxSUdXcm95UGhaUGo2TnBCOGxROTlOWGtw?oc=5",
+      "source": "시사캐스트",
+      "published_date": "2026-12-22",
+      "summary": "부산역 주차난 해소 나선 코레일, 주차빌딩 민간개발사업자 모집&nbsp;&nbsp;시사캐스트",
+      "category": "뉴스",
+      "collected_date": "2026-12-22"
+    },
     {
       "id": "e2d4617f",
       "title": "과천 지식정보타운 입주기업, 교통·주차난 개선 요구 - OBS경인TV",
@@ -21,6 +91,86 @@
       "summary": "용인특례시, 빈집 정비해 주민 주차난 해소 나선다&nbsp;&nbsp;이뉴스투데이",
       "category": "뉴스",
       "collected_date": "2026-12-21"
+    },
+    {
+      "id": "c5666c6e",
+      "title": "경북도의회, 빈 점포 활용·공유주차 확대로 침체 상권 살린다 - 이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Bak5qZi1STkVBcFh5QWRmaV81ZnNhenBTdVVsUFptRzVYemJYUGZwbWpJOWNaSXVkN3ZJTzVIYXptSERSNENQLW5vOGFmNzJJZmlPLQ?oc=5",
+      "source": "이투데이",
+      "published_date": "2026-12-21",
+      "summary": "경북도의회, 빈 점포 활용·공유주차 확대로 침체 상권 살린다&nbsp;&nbsp;이투데이",
+      "category": "뉴스",
+      "collected_date": "2026-12-22"
+    },
+    {
+      "id": "dc75f27f",
+      "title": "경북도의회, 구미 빈 점포 조사…임대료 지원·공유주차로 상권 회복 모색 - www.kyongbuk.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yQXdzVWUySVdsLVFkWTZqWVVoWFZQMjg1ZHdPS2F1ZTBTV3NMSmM0eUotbnhMS1VTUGMtTFFTbEtHenBzTnZqcnhTVjlhbkJJZ1FjNDVsUzJXdHlOdFE5elZ6TnJ2VWZJeWEtUElZVQ?oc=5",
+      "source": "www.kyongbuk.co.kr",
+      "published_date": "2026-12-21",
+      "summary": "경북도의회, 구미 빈 점포 조사…임대료 지원·공유주차로 상권 회복 모색&nbsp;&nbsp;www.kyongbuk.co.kr",
+      "category": "뉴스",
+      "collected_date": "2026-12-22"
+    },
+    {
+      "id": "1469b2ea",
+      "title": "[패트롤]경북도의회-정용채 경북도의원 - 에너지경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oMDNwSlhzd1puVFpMLW1XSGx6YVdCUURPdzFhSGF4eGNXeHdFT1B5X1RMYWdEUDdNSmFVaVJlRzRfMk5lclVZb1VsR0dkUHhtUlFHa0VSMFBaMmM?oc=5",
+      "source": "에너지경제신문",
+      "published_date": "2026-12-21",
+      "summary": "[패트롤]경북도의회-정용채 경북도의원&nbsp;&nbsp;에너지경제신문",
+      "category": "뉴스",
+      "collected_date": "2026-12-22"
+    },
+    {
+      "id": "28e44da6",
+      "title": "경북도의회, 지역 공실점포 없애고 침체 상권도 살린다 - 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9reS1JVzhXVF9RVW1RanJaaEhaZkNmS3NFUlp0a2RYUlo3ZEZwcG9aREw4YnBudDVNR2RJRWJRcnFEQjRvZmxFM3RRUXptOHJPRDRSNmoxT0Y5U2xYSTRvZFppTlQ?oc=5",
+      "source": "매일일보",
+      "published_date": "2026-12-21",
+      "summary": "경북도의회, 지역 공실점포 없애고 침체 상권도 살린다&nbsp;&nbsp;매일일보",
+      "category": "뉴스",
+      "collected_date": "2026-12-22"
+    },
+    {
+      "id": "c4a96b4f",
+      "title": "텅 빈 점포에 새 활력을…경북도심 `공실의 역발상` 찾는다 - 매일신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ab3JNRmU5WXVfbnJnQnlBc1RXRmpGa3dEWHNwcGFMdS1QWDZHQmtMTG1kdlQzUV9tdGJ6Zm1iMklLbzlMX1NnUmtNXzlxWU1qajVlTlRvOEl0NzdHWGpyUU5R?oc=5",
+      "source": "매일신문",
+      "published_date": "2026-12-21",
+      "summary": "텅 빈 점포에 새 활력을…경북도심 `공실의 역발상` 찾는다&nbsp;&nbsp;매일신문",
+      "category": "뉴스",
+      "collected_date": "2026-12-22"
+    },
+    {
+      "id": "a6e53de6",
+      "title": "주차난 시달리는 대구공항…외곽 주차장·셔틀버스 검토 - 영남일보",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91QTk1SHJRV3VObnlpaUpzbjVmNFdWMHJNNjFNSHZRalprVXY5VmNyQ0FNLVRXVjZHaS1OUnc4dmVNaERfNG9QbFFuTmN2TjA5eE5lTmZ1TG5EQUZkLW50aDk5UmNfRkpwal93?oc=5",
+      "source": "영남일보",
+      "published_date": "2026-12-21",
+      "summary": "주차난 시달리는 대구공항…외곽 주차장·셔틀버스 검토&nbsp;&nbsp;영남일보",
+      "category": "뉴스",
+      "collected_date": "2026-12-22"
+    },
+    {
+      "id": "b4a93c70",
+      "title": "대구공항 주차난 해소하고 해외 하늘길 넓힌다 - 경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03cTFfM3VuLV8wRkpwX0NMaGVsMGpuTUh3QjN6bGJZcW80cVg2T3JZcXNtdkpoSW81dzgxOTkxVThBUnplNzZBLUF3c3AzUHRVSENXN3VleHAtUQ?oc=5",
+      "source": "경북매일",
+      "published_date": "2026-12-21",
+      "summary": "대구공항 주차난 해소하고 해외 하늘길 넓힌다&nbsp;&nbsp;경북매일",
+      "category": "뉴스",
+      "collected_date": "2026-12-22"
+    },
+    {
+      "id": "0eb3791e",
+      "title": "나도 모르게 과태료 10만 원! 전기차 충전구역 올바른 이용법 - 정보소통광장",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56aWRPa2Q1UFBUWE5rYmN4N0FyS1hzNTdnMXVaam9CdWRMV0E0WG55aDNoTlpTOC1wc2s5a1YtZjYtTHF3QTktbV81dGp6R0YxMjk0Vk11cnA?oc=5",
+      "source": "서울 정보소통광장",
+      "published_date": "2026-12-21",
+      "summary": "나도 모르게 과태료 10만 원! 전기차 충전구역 올바른 이용법&nbsp;&nbsp;정보소통광장",
+      "category": "공고·결재문서",
+      "collected_date": "2026-12-22"
     },
     {
       "id": "bcdf6a9b",
@@ -1751,6 +1901,16 @@
       "summary": "[위클리오늘] 기춘희 전남광주 서구의원, “농성2동 공공복합청사 주차난 심각…공영주차장 건립해야”&nbsp;&nbsp;위클리오늘",
       "category": "뉴스",
       "collected_date": "2026-12-05"
+    },
+    {
+      "id": "c9ee9bc5",
+      "title": "[서울 산책] 서울을 걷다, 건축을 만나다 - 정보소통광장",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLN1VMaFJxaFV0cXBQaTJmdlNrRTFIZjVTRF9rN2cyclgtSTdWVXgxdWdYWHE3dzRVQUFGdFlJOW5DNjJVOUlKWWwwbHdndkdaZFhfRlp4RE1OUQ?oc=5",
+      "source": "서울 정보소통광장",
+      "published_date": "2026-12-03",
+      "summary": "[서울 산책] 서울을 걷다, 건축을 만나다&nbsp;&nbsp;정보소통광장",
+      "category": "공고·결재문서",
+      "collected_date": "2026-12-22"
     },
     {
       "id": "5af604f5",
