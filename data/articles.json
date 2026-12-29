@@ -1,7 +1,97 @@
 {
-  "last_updated": "2026-12-28",
-  "total_count": 1772,
+  "last_updated": "2026-12-29",
+  "total_count": 1782,
   "articles": [
+    {
+      "id": "17e37168",
+      "title": "울산 제일중학교 부설주차장 무료 개방…중구와 협약 - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LbFZodUhwcTVjLTJPc3RmSzNDX19QNThPZEtkWkc1ejZfUURHbDk4dHp4NTRUbm1EU3djM1hVaTMwMkgyWmVoa0RMVDlrWW1lcUE?oc=5",
+      "source": "뉴스1",
+      "published_date": "2026-12-29",
+      "summary": "울산 제일중학교 부설주차장 무료 개방…중구와 협약&nbsp;&nbsp;뉴스1",
+      "category": "뉴스",
+      "collected_date": "2026-12-29"
+    },
+    {
+      "id": "f6f16288",
+      "title": "[현장 속 의정활동] 배준서 의원이 끌어낸 주차난 해법…권선동에 281면 주차장 - 인천일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUblBGN0JTYWlhemxPTUJEYzdhWHJacG9qdlJoT1RabVo1dmtnUjh6U1RWN21tRmhRbVQtamJiOTVKdUJwbk5NNFlDQmNZd0ZDbmM1MUFndnRBX1FIdXdoOExNVmxiV25MVFhjREZ2dkk?oc=5",
+      "source": "인천일보",
+      "published_date": "2026-12-29",
+      "summary": "[현장 속 의정활동] 배준서 의원이 끌어낸 주차난 해법…권선동에 281면 주차장&nbsp;&nbsp;인천일보",
+      "category": "뉴스",
+      "collected_date": "2026-12-29"
+    },
+    {
+      "id": "ffe0efd0",
+      "title": "인천 남동산단 주차난·노후시설 개선…2단계 문화·여가공간 조성 추진 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JRFNpQXc2aXNuU2JfT1B4WHY3ZkI5ZVZLQzFFSTM4WWxVWDQzd2Q0dVdpczdnUnhFX3otOEFEWXVuVmlnc3NNRE1kYmk0d0MwWnRPM09nMDZHNU96?oc=5",
+      "source": "뉴스핌",
+      "published_date": "2026-12-29",
+      "summary": "인천 남동산단 주차난·노후시설 개선…2단계 문화·여가공간 조성 추진&nbsp;&nbsp;뉴스핌",
+      "category": "뉴스",
+      "collected_date": "2026-12-29"
+    },
+    {
+      "id": "5c44f19f",
+      "title": "단양 수변 공영주차장 오픈…\"구경시장 주차난 해소\" - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4tYWs2RUo5Z3lfXzBoXy1CN2V3U3Bjb09yeDZ5RlBLcUpLaHNOTWFJZUo2OU9Wal9xWHhyM1pjMUo2Z1JfLWNIVmpDZDZlbzV4X09FdEUzVnVBdDFyS3FlQWt2OTNoblprNTR5QTctOUFYd0pWcDAzbNIBeEFVX3lxTE4tYWs2RUo5Z3lfXzBoXy1CN2V3U3Bjb09yeDZ5RlBLcUpLaHNOTWFJZUo2OU9Wal9xWHhyM1pjMUo2Z1JfLWNIVmpDZDZlbzV4X09FdEUzVnVBdDFyS3FlQWt2OTNoblprNTR5QTctOUFYd0pWcDAzbA?oc=5",
+      "source": "뉴시스",
+      "published_date": "2026-12-29",
+      "summary": "단양 수변 공영주차장 오픈…\"구경시장 주차난 해소\"&nbsp;&nbsp;뉴시스",
+      "category": "뉴스",
+      "collected_date": "2026-12-29"
+    },
+    {
+      "id": "08e2da46",
+      "title": "단양 수변로 공영주차장 준공… 139면 확보, 도심 주차난 해소 기대 - 충청타임즈",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMUXJjODRPSWQ1Vm1YNGtlVU1YSDdLWmpYQTV5QUtnS1lLTnBLdjZPdFUzZWdTUHUyWGlDbkhCaUZTVHN0VkdxSzN0UW9EbU5NTXYxUjZWa1lzR3RrUzZRZFc2NEZRSjhI?oc=5",
+      "source": "충청타임즈",
+      "published_date": "2026-12-29",
+      "summary": "단양 수변로 공영주차장 준공… 139면 확보, 도심 주차난 해소 기대&nbsp;&nbsp;충청타임즈",
+      "category": "뉴스",
+      "collected_date": "2026-12-29"
+    },
+    {
+      "id": "e6144d60",
+      "title": "속초 먹거리단지 주차난 해소 ‘속도’ - 강원도민일보",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wUUxYM05IWXRSRnFfemtCQ3RpaW0xTV9YY2tmQXhxa0VCQkxGekxDT3JTRks5MWVuS2FUcnZpaHFjSmUwMEJfVmZ3UC1Hb2VBdXpzNjVPV3pYMi1POFpKb09fOS1qU0RB?oc=5",
+      "source": "강원도민일보",
+      "published_date": "2026-12-29",
+      "summary": "속초 먹거리단지 주차난 해소 ‘속도’&nbsp;&nbsp;강원도민일보",
+      "category": "뉴스",
+      "collected_date": "2026-12-29"
+    },
+    {
+      "id": "f01a9d00",
+      "title": "단양읍 수변로 만성 주차난 해소 기대, 공영주차장 139면 확보 - 충북일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0SVgySTBXVFRtNTRoTWhERHhWbGhsckxWNnNUZEx5RGp4VUYyc1dzd0xMLVZjMER2OGlpa0dEenhqbkgxdzFyenNWdTdORUdua05ZNDg3M3FoUDFUa2J5MnVR?oc=5",
+      "source": "충북일보",
+      "published_date": "2026-12-29",
+      "summary": "단양읍 수변로 만성 주차난 해소 기대, 공영주차장 139면 확보&nbsp;&nbsp;충북일보",
+      "category": "뉴스",
+      "collected_date": "2026-12-29"
+    },
+    {
+      "id": "47b20c45",
+      "title": "단양 수변로 주차난 숨통 트인다…153억 들여 공영주차장 준공 - 충남일보",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KTExlNUZZT2w0bVpyYjI1TGVnT2dlX1o4OTB0c2tPbFZJSHZTVlRrVm9mQU1XcnpIZDRTZlpRc1g4Qzk1NnpqQ3JVRVhBU1dndGQwNEM2Tzd6SXRwa2hOM25QclpuMG9GcHpaWUJwZ0l4bTQ?oc=5",
+      "source": "충남일보",
+      "published_date": "2026-12-29",
+      "summary": "단양 수변로 주차난 숨통 트인다…153억 들여 공영주차장 준공&nbsp;&nbsp;충남일보",
+      "category": "뉴스",
+      "collected_date": "2026-12-29"
+    },
+    {
+      "id": "001b7601",
+      "title": "서귀포시, 도심 주차난 풀고 침수 막는다 ‘내년 2177억’ 투자 - 뉴스프리존",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LUG10LUNSdHJRUkYzcUpFV0ZIMzFfdFhxRV9UeC1wTWFhQ0YyeUtFVjZHMzV0V1NZSlRBd0VvcTVoME1YU01MVkJNUDlPMXRiM3RTSHE0Z0UyVm9pVTM4RG9zYnlOdFd2czBuNmNRcnNzYlnSAXdBVV95cUxOU0psbUgwX2pub3lGdEZFRkNCSG16UDMwRDdlVWMtQ3BoQ1kzc2VJZnIwZ1V4RzhYRDIxaUZjTWxWelp6MFdYdlFHVnd4Y0kzNWtWZFZZZTY3alZyVnUzU3F3a2lVSVZIQmdFLUJPTGdpSmxKNnJmWQ?oc=5",
+      "source": "뉴스프리존",
+      "published_date": "2026-12-29",
+      "summary": "서귀포시, 도심 주차난 풀고 침수 막는다 ‘내년 2177억’ 투자&nbsp;&nbsp;뉴스프리존",
+      "category": "뉴스",
+      "collected_date": "2026-12-29"
+    },
     {
       "id": "9238da40",
       "title": "먹거리단지 고질적 주차난 해소 나선 속초시 - 강원일보",
@@ -951,6 +1041,16 @@
       "summary": "성북구, 부설주차장 개방 활성화… 참여 시설 개선 지원&nbsp;&nbsp;경인신문",
       "category": "뉴스",
       "collected_date": "2026-12-27"
+    },
+    {
+      "id": "094ebfbe",
+      "title": "성북구, 부설주차장 개방 활성화… 참여 시설 개선 지원 - 시사일보",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fbHdaVUJ2bXBTTTM1SHh4UDNNMGxndzZraTlFVmVSOGp1VVU0QlpYX3hBa0ttdmxMZy1mZE1FOWN1UGFOVFJXZm9pSjk?oc=5",
+      "source": "시사일보",
+      "published_date": "2026-12-18",
+      "summary": "성북구, 부설주차장 개방 활성화… 참여 시설 개선 지원&nbsp;&nbsp;시사일보",
+      "category": "뉴스",
+      "collected_date": "2026-12-29"
     },
     {
       "id": "47d2c684",
