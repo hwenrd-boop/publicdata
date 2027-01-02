@@ -1,7 +1,17 @@
 {
-  "last_updated": "2027-01-01",
-  "total_count": 1804,
+  "last_updated": "2027-01-02",
+  "total_count": 1806,
   "articles": [
+    {
+      "id": "a8e8f3d6",
+      "title": "신축일수록 주차난 심각…2020년대 준 - 이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12TTB3bG5YRUxneUJKOXBUVks2eURRV2g1UlQyeTl4V3NvWGI0c1FpeUh4SFZTZ092ZEtIRUNKbzZnSTR5SXQwSzJKQl8yYnJReVFoejUwZm5xdF9jQUFuNnFKT0c0QTcx?oc=5",
+      "source": "이투데이",
+      "published_date": "2027-01-01",
+      "summary": "신축일수록 주차난 심각…2020년대 준&nbsp;&nbsp;이투데이",
+      "category": "뉴스",
+      "collected_date": "2027-01-02"
+    },
     {
       "id": "79bf627c",
       "title": "대구도서관 주차난 숨통 트인다…278면 평화공원 지하주차장 새해 정식 운영 - 아이뉴스24",
@@ -17951,6 +17961,16 @@
       "summary": "서울 지방세 6,000원 '포인트'로 내세요~&nbsp;&nbsp;정보소통광장",
       "category": "공고·결재문서",
       "collected_date": "2026-12-09"
+    },
+    {
+      "id": "7dc683c6",
+      "title": "국내 최초 터미널형 잠실환승센터 3일 문 연다 - 정보소통광장",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sZ1FseDhkU2wwa1Bqd0xOTFh6bVBXaDRtVjQtRUc5SU1KTy11ZEFyM041SEJGZi1nc083T2JpQlZOaHVIUnpNX3dYaU9sLVB4VFotYkYzYnI?oc=5",
+      "source": "서울 정보소통광장",
+      "published_date": "2016-12-01",
+      "summary": "국내 최초 터미널형 잠실환승센터 3일 문 연다&nbsp;&nbsp;정보소통광장",
+      "category": "공고·결재문서",
+      "collected_date": "2027-01-02"
     },
     {
       "id": "462ef301",
